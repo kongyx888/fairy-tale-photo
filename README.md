@@ -1,6 +1,6 @@
-# 童话公主动画化
+# 把普通照片变成“迪士尼公主动画电影”风格美图
 
-将真人照片、合照或拼图重绘成三维童话动画电影画面，保留人物的辨识特征、发型、动作，以及服装和场景的主要特征。
+将真人照片重绘成三维迪士尼公主动画电影画面，保留人物的辨识特征、发型、动作，以及服装和场景的主要特征。
 
 ## 使用方式
 
@@ -17,7 +17,9 @@
 
 保留原照片中人物的发型、礼服配色和代表性动作，将多格照片中的人物重新编排成一张 3D 童话动画合照。
 
-| 原始照片 | 动画效果示意 |
+| 原始照片 | 迪士尼动画风效果示意 |
 | :---: | :---: |
-| ![原始照片拼图](assets/demo-before.png) | ![3D 童话动画合照](assets/demo-after.png) |
+|<img width="1080" height="1451" alt="image" src="https://github.com/user-attachments/assets/3ed9c4d8-393e-4b57-91a5-31fca33b5568" />|<img width="1446" height="1087" alt="image" src="https://github.com/user-attachments/assets/0f5e6c11-aa17-4882-8f9b-9f4b5a02a547" />|
+
+
 
