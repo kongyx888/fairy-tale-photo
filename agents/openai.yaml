@@ -1,0 +1,13 @@
+interface:
+  display_name: 童话公主动画化
+  short_description: 保留原图人物辨识度与服装场景，重绘为精致的三维童话动画电影画面
+  default_prompt: 用 $fairy-tale-photo 把我上传的照片变成迪士尼公主动画电影风格。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
