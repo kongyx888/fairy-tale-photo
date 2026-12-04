@@ -13,3 +13,10 @@
 单张照片默认保留原构图。可以指定输出比例、指定保留的服饰细节，或要求保留拼图布局。
 
 本项目与迪士尼无隶属或合作关系。
+
+示例
+原图
+<img width="1179" height="2556" alt="0cabaded2b293cd56c6e84f55dd8ea2d" src="https://github.com/user-attachments/assets/ba290edf-4f28-46ae-aa8a-7804758d688f" />
+生成效果图
+<img width="1179" height="2556" alt="5239f04f87520777184eaf3e0b730056" src="https://github.com/user-attachments/assets/ada2f1c9-6534-4b4a-9f16-a9823f266340" />
+
