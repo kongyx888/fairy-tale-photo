@@ -19,5 +19,5 @@
 
 | 原始照片 | 动画效果示意 |
 | :---: | :---: |
-| ![原始照片拼图](assets/demo-before.jpg) | ![3D 童话动画合照](assets/demo-after.jpg) |
+| ![原始照片拼图](assets/demo-before.png) | ![3D 童话动画合照](assets/demo-after.png) |
 
